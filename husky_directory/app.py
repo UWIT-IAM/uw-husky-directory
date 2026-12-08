@@ -141,6 +141,19 @@ class AppInjectorModule(Module):
         # app instance is created.
 
         # We've done our pre-work; now we can create the instance itself.
+
+        # Flask-Injector introspects (scans the signatures of all the functions)
+        # Jinja globals for dependcy injection(including Flask's own url_for)
+        # Flask's url_for has a `**values: typing.Any` parameter,
+        # and Injector refuses to bind `Any` ("Injecting Any is not supported"), which
+        # crashes every template render that calls url_for().
+        # Stripping the annotation
+        # avoids triggering injector's "Injecting Any is not supported" error.
+        # See: https://github.com/python-injector/flask_injector/issues/78
+        # Origin: We kept getting a test error, E AttributeError: 'NoneType' object has no attribute 'attrs'
+        # Further, flask_client.get("/") -> 500 Injecting Any is not supported -> GH reference above for the workaround.
+        Flask.url_for.__annotations__ = {}
+
         app = Flask("husky_directory")
         app.jinja_env.trim_blocks = True
         app.jinja_env.lstrip_blocks = True
