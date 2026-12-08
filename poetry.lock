@@ -650,19 +650,19 @@ injector = ">=0.20.0"
 
 [[package]]
 name = "flask-session"
-version = "0.3.2"
-description = "Adds server-side session support to your Flask application"
+version = "0.5.0"
+description = "Server-side session support for Flask"
 optional = false
-python-versions = "*"
+python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "Flask-Session-0.3.2.tar.gz", hash = "sha256:0768e2bbf06f963ec1aa711bde7aa32dc39ff70f89b495d6db687d899eae4423"},
-    {file = "Flask_Session-0.3.2-py2.py3-none-any.whl", hash = "sha256:d75eb27f918421ccaf1ba86353348b84ecf07fc64ce40ff7ad05a190c4bf50f1"},
+    {file = "Flask-Session-0.5.0.tar.gz", hash = "sha256:190875e6aebf2953c6803d42379ef3b934bc209ef8ef006f97aecb08f5aaeb86"},
+    {file = "flask_session-0.5.0-py3-none-any.whl", hash = "sha256:1619bcbc16f04f64e90f8e0b17145ba5c9700090bb1294e889956c1282d58631"},
 ]
 
 [package.dependencies]
 cachelib = "*"
-Flask = ">=0.8"
+flask = ">=2.2"
 
 [[package]]
 name = "gevent"
@@ -2426,4 +2426,4 @@ testing = ["coverage[toml]", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "25c61284e4fade6e892293455104233875d0fe073faa624796365c43c4b98bea"
+content-hash = "613d145247b3183a5f7f329e8ad2b1f0795c2615852029ae5211195347394e78"
