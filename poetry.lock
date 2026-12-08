@@ -634,19 +634,19 @@ docs = ["furo", "sphinx"]
 
 [[package]]
 name = "flask-injector"
-version = "0.13.0"
+version = "0.15.0"
 description = "Adds Injector, a Dependency Injection framework, support to Flask."
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "Flask-Injector-0.13.0.tar.gz", hash = "sha256:d527f82dfa118acd3011da02edeef855ac7ec656383e2cb6b811071f4f6364a3"},
-    {file = "Flask_Injector-0.13.0-py2.py3-none-any.whl", hash = "sha256:b056234827951ea5c1e5ccccd40b562540e24465913cccc95f4ab2ee831cd37c"},
+    {file = "Flask-Injector-0.15.0.tar.gz", hash = "sha256:567c69da7657b96565db990bb7c87cc0acf04e383714341954902f1ef85c5875"},
+    {file = "Flask_Injector-0.15.0-py2.py3-none-any.whl", hash = "sha256:9908904ab8d8830e5160b274fd5dd73453741c9c618d3fc6deb2b08d894f4ece"},
 ]
 
 [package.dependencies]
-Flask = "*"
-injector = ">=0.10.0"
+Flask = ">=2.2.0"
+injector = ">=0.20.0"
 
 [[package]]
 name = "flask-session"
@@ -872,18 +872,18 @@ files = [
 
 [[package]]
 name = "injector"
-version = "0.19.0"
+version = "0.24.0"
 description = "Injector - Python dependency injection framework, inspired by Guice"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "injector-0.19.0-py2.py3-none-any.whl", hash = "sha256:2e5f5629d9c42f8ed8a3f8a5b4e9dc8ac80547cd95c7ce0bd0fc3f4baae6bc77"},
-    {file = "injector-0.19.0.tar.gz", hash = "sha256:3eaaf51cd3ba7be1354d92a5210c8bba43dd324300eafd214e1f2568834a912f"},
+    {file = "injector-0.24.0-py3-none-any.whl", hash = "sha256:47294c7a7fdb811f0d1b442a1e0152bb2fc28b2ccaaba4cba44e5e125e0da2d0"},
+    {file = "injector-0.24.0.tar.gz", hash = "sha256:e85a75d1516cff2f03170f3fd1219f56acb25c9a05e307819ae0dcde3dad3d3f"},
 ]
 
 [package.extras]
-dev = ["black ; implementation_name == \"cpython\"", "check-manifest", "dataclasses ; python_version < \"3.7\"", "mypy ; implementation_name == \"cpython\"", "pytest", "pytest-cov (>=2.5.1)"]
+dev = ["black (==24.3.0) ; implementation_name == \"cpython\"", "build (==1.0.3)", "check-manifest (==0.49)", "click (==8.1.7)", "coverage[toml] (==7.3.2)", "exceptiongroup (==1.2.0)", "importlib-metadata (==7.0.0)", "iniconfig (==2.0.0)", "mypy (==1.7.1) ; implementation_name == \"cpython\"", "mypy-extensions (==1.0.0)", "packaging (==25.0)", "pathspec (==0.12.1)", "platformdirs (==4.1.0)", "pluggy (==1.3.0)", "pyproject-hooks (==1.0.0)", "pytest (==7.4.3)", "pytest-cov (==4.1.0)", "tomli (==2.0.1)", "typing-extensions (==4.9.0) ; python_version < \"3.9\"", "zipp (==3.19.1)"]
 
 [[package]]
 name = "isodate"
@@ -2426,4 +2426,4 @@ testing = ["coverage[toml]", "zope.event", "zope.testing"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "4d708db47eaa38eadf236327164bfc9c2d5a54037d338394fdd969171a81835c"
+content-hash = "25c61284e4fade6e892293455104233875d0fe073faa624796365c43c4b98bea"
