@@ -150,8 +150,8 @@ class AppInjectorModule(Module):
         # Stripping the annotation
         # avoids triggering injector's "Injecting Any is not supported" error.
         # See: https://github.com/python-injector/flask_injector/issues/78
-        # Origin: We kept getting a test error, E AttributeError: 'NoneType' object has no attribute 'attrs'
-        # Further, flask_client.get("/") -> 500 Injecting Any is not supported -> GH reference above for the workaround.
+        # Origin: We kept getting a test error, E AttributeError:'NoneType' object has no attribute 'attrs'
+        # Further, flask_client.get("/") -> 500 Injecting Any is not supported -> GH reference above for the workaround
         Flask.url_for.__annotations__ = {}
 
         app = Flask("husky_directory")
