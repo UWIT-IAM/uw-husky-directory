@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 source ./scripts/globals.sh
+build_script="$(poetry run fingerprinter -o build-script) -p"
 
 REPO_API_URL=https://api.github.com/repos/uwit-iam/uw-husky-directory
 
@@ -98,7 +99,7 @@ function configure_deployment {
     target_cluster=dev
     deploy_version="$(poetry version -s).local.$(whoami)"
     echo "Building version ${deploy_version} for release"
-    $build_script -p --release "${deploy_version}" --build-arg "HUSKY_DIRECTORY_VERSION=${deploy_version}"
+    $build_script -p --release $deploy_version
   fi
   if [[ -z "${target_cluster}" ]]
   then
